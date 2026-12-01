@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-30",
+  "collectedAt": "2026-12-01",
   "source": "https://www.apple.com/shop/refurbished/mac/mac-mini",
   "products": [
     {
@@ -3641,7 +3641,7 @@
       "refurbPrice": 1869,
       "retailPrice": 1899,
       "discount": 15.3,
-      "lastSeen": "2026-10-27",
+      "lastSeen": "2026-12-01",
       "firstSeen": "2026-02-09",
       "sightings": [
         {
@@ -3690,6 +3690,10 @@
         },
         {
           "date": "2026-10-27",
+          "price": 1869
+        },
+        {
+          "date": "2026-12-01",
           "price": 1869
         }
       ]
@@ -4625,7 +4629,7 @@
       "refurbPrice": 2289,
       "retailPrice": 2199,
       "discount": 15,
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-01",
       "firstSeen": "2026-02-10",
       "sightings": [
         {
@@ -4739,6 +4743,10 @@
         {
           "date": "2026-11-30",
           "price": 2289
+        },
+        {
+          "date": "2026-12-01",
+          "price": 2289
         }
       ]
     },
@@ -4797,7 +4805,7 @@
       "refurbPrice": 2379,
       "retailPrice": 2299,
       "discount": 15.2,
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-01",
       "firstSeen": "2026-02-12",
       "sightings": [
         {
@@ -4918,6 +4926,10 @@
         },
         {
           "date": "2026-11-29",
+          "price": 2379
+        },
+        {
+          "date": "2026-12-01",
           "price": 2379
         }
       ]
@@ -5057,7 +5069,7 @@
       "refurbPrice": 2549,
       "retailPrice": 2399,
       "discount": 15,
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-12-01",
       "firstSeen": "2026-02-09",
       "sightings": [
         {
@@ -5118,6 +5130,10 @@
         },
         {
           "date": "2026-11-27",
+          "price": 2549
+        },
+        {
+          "date": "2026-12-01",
           "price": 2549
         }
       ]
@@ -5257,7 +5273,7 @@
       "refurbPrice": 2719,
       "retailPrice": 2599,
       "discount": 15,
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-01",
       "firstSeen": "2026-02-12",
       "sightings": [
         {
@@ -5346,6 +5362,10 @@
         },
         {
           "date": "2026-11-30",
+          "price": 2719
+        },
+        {
+          "date": "2026-12-01",
           "price": 2719
         }
       ]
@@ -5957,7 +5977,7 @@
       "refurbPrice": 3649,
       "retailPrice": 3299,
       "discount": 15.2,
-      "lastSeen": "2026-10-20",
+      "lastSeen": "2026-12-01",
       "firstSeen": "2025-10-29",
       "sightings": [
         {
@@ -5986,6 +6006,10 @@
         },
         {
           "date": "2026-10-20",
+          "price": 3649
+        },
+        {
+          "date": "2026-12-01",
           "price": 3649
         }
       ]
@@ -6125,7 +6149,7 @@
       "refurbPrice": 4589,
       "retailPrice": 3799,
       "discount": 15,
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-01",
       "firstSeen": "2026-02-02",
       "sightings": [
         {
@@ -6146,6 +6170,10 @@
         },
         {
           "date": "2026-11-30",
+          "price": 4589
+        },
+        {
+          "date": "2026-12-01",
           "price": 4589
         }
       ]
