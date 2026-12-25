@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-24",
+  "collectedAt": "2026-12-25",
   "source": "https://www.apple.com/shop/refurbished/mac/mac-mini",
   "products": [
     {
@@ -297,7 +297,7 @@
       "refurbPrice": 679,
       "retailPrice": 599,
       "discount": 15,
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-25",
       "firstSeen": "2026-02-12",
       "sightings": [
         {
@@ -430,6 +430,10 @@
         },
         {
           "date": "2026-12-23",
+          "price": 679
+        },
+        {
+          "date": "2026-12-25",
           "price": 679
         }
       ]
@@ -6521,7 +6525,7 @@
       "refurbPrice": 5689,
       "retailPrice": 4699,
       "discount": 15.1,
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "firstSeen": "2026-01-28",
       "sightings": [
         {
@@ -6578,6 +6582,10 @@
         },
         {
           "date": "2026-12-24",
+          "price": 5689
+        },
+        {
+          "date": "2026-12-25",
           "price": 5689
         }
       ]
